@@ -39,18 +39,18 @@
     "nuxt-component-pagination": "git+https://github.com/Galexia-Agency/nuxt-component-pagination.git#dd4d0bea6b2853a977b5a97528c0b286a40534ba",
     "sass": "^1.108.2",
     "vue": "^3.5.46",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261127.1",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.0.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "eslint": "^10.15.0",
     "eslint-config-galexia": "npm:@galexia-agency/eslint-config-galexia@3.3.0",
     "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "postcss-html": "^2.0.1",
     "postcss-scss": "^4.0.9",
     "stylelint": "^15.11.0",
